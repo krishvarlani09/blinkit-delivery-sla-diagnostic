@@ -15,9 +15,7 @@ KPI Definition
 KPI: Sub-10-Minute Compliance
 An order is on time when its delivery time is 10 minutes or less. Exactly 10 minutes counts as on time. Cancelled orders are excluded because they have no delivery time.
 Sub-10-Minute Compliance (%) =
-    Number of delivered orders with delivery_minutes <= 10
-    ------------------------------------------------------ × 100
-                 Number of delivered orders
+    Number of delivered orders with delivery_minutes <= 10 divided by Number of delivered orders × 100
 ```
 Date field: `order_date`
 Source table: `orders` in `blinkit_sla.db`
