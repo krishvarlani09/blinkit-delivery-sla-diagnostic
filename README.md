@@ -69,7 +69,7 @@ The dashboard is submitted as a written specification with the view settings and
 
 Tools
 The project can be completed using free tools:
-Python 3.9+ and the built-in `sqlite3` module for database generation and validation
+Google Colab (Python development and execution)
 SQLite or a free online SQLite environment for SQL queries
 Google Sheets or Excel for spreadsheet analysis
 Tableau Public for building and checking the dashboard views
