@@ -308,7 +308,7 @@ Dashboard size: Fixed size, 1200 × 768 pixels.
 
 Dashboard components and order:\*\*
 
-1\. Dashboard title
+1\. Dashboard title - Blinkit Delivery SLA Analysis Dashboard
 
 2\. W5 — Big Numbers
 
@@ -434,3 +434,5 @@ View shown: W4 — Category Compliance.
 
 Annotation text: Fruits \& Vegetables recorded 62.40% compliance, the lowest among the five categories.
 
+
+TableAu Public Link - https://public.tableau.com/authoring/Blinkit_SLA_analysis/Dashboard1#2
